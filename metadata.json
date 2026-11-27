@@ -1,0 +1,6 @@
+{
+  "name": "FraudLens",
+  "description": "AI-powered financial safety, transaction risk analysis, scam message detection, and fraud awareness platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

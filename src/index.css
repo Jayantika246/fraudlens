@@ -1,0 +1,91 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --fl-bg-main: #f5f1e6;
+    --fl-bg-card: #fffcf6;
+    --fl-bg-sidebar: #eee9dc;
+    --fl-bg-subtle: #e7e1d1;
+    --fl-border: #e1dac9;
+    --fl-green-primary: #315c43;
+    --fl-green-deep: #234735;
+    --fl-sage-soft: #dde8d5;
+    --fl-sage-secondary: #a8c3a0;
+    --fl-yellow-butter: #f8e6a5;
+    --fl-yellow-accent: #e7c968;
+    --fl-text-primary: #25352b;
+    --fl-text-secondary: #77776c;
+    --fl-danger: #c2594e;
+    --fl-danger-soft: #fae9e6;
+    --fl-warning: #9e7319;
+    --fl-warning-soft: #f8e6a5;
+  }
+
+  .dark {
+    --fl-bg-main: #131a16;
+    --fl-bg-card: #1a241e;
+    --fl-bg-sidebar: #161f1a;
+    --fl-bg-subtle: #212e26;
+    --fl-border: #2a3930;
+    --fl-green-primary: #4e8a66;
+    --fl-green-deep: #3d7253;
+    --fl-sage-soft: #223529;
+    --fl-sage-secondary: #5c8369;
+    --fl-yellow-butter: #3d341c;
+    --fl-yellow-accent: #d9b854;
+    --fl-text-primary: #f1ede2;
+    --fl-text-secondary: #a3ab9f;
+    --fl-danger: #e28075;
+    --fl-danger-soft: #3a211f;
+    --fl-warning: #e7c968;
+    --fl-warning-soft: #38301b;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--fl-bg-main);
+    color: var(--fl-text-primary);
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: "Fraunces", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(119, 119, 108, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(119, 119, 108, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
